@@ -596,6 +596,22 @@ projects:
     paper: https://arxiv.org/abs/2606.24107
     notes: README 说明需配置 DashScope、SiliconFlow 和 RunningHub 等外部服务
 
+  - name: Banzhuan Drama Studio
+    repo: https://github.com/sjzbh/banzhuan-drama-studio
+    team: [sjzbh]
+    category: end-to-end
+    description: 本地优先的小说转漫剧工作台，覆盖章节/节拍/导演计划、角色参考图、分镜、Seedream/Seedance 视频、逐句配音、ffmpeg 合成、质量门禁、持久任务队列与 MCP
+    tags: [novel-to-video, motion-comic, storyboard, character-consistency, seedance, seedream, tts, durable-jobs, quality-gates, mcp, local-first]
+    license: MIT
+    stars: 0
+    deployment: [local, desktop, windows, macos]
+    commercial_api_required: true
+    source_available: true
+    status: active
+    homepage: https://github.com/sjzbh/banzhuan-drama-studio
+    checked_at: "2026-12-16"
+    notes: Checked December 16, 2026 Beijing time; v0.3.0; Windows/macOS bundles and a 75s walkthrough demo; real API smoke covered DeepSeek text and text/image failover; the demo reuses an existing completed real project rather than regenerating paid video/TTS live; early public release with 0 stars at check
+
 observation_watchlist:
   - name: Dralo Studio
     repo: https://github.com/lnblfkj-del/Dralo-Studio
