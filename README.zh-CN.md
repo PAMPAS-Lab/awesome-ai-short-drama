@@ -61,6 +61,7 @@ workflows, models, and resources for AI short-drama and micro-series production.
 | 🏆⚠️🏠 [ZJT](https://github.com/jeffstric/ZJT) | jeffstric / 智剧通 | 多智能体短剧制作平台，覆盖剧本、分镜画布、视频合成、TTS、浏览器协作和用户级算力治理 | Apache-2.0 附加条款 | 181 | 自定义许可证限制多空间托管服务和品牌移除；适合教培和团队场景 |
 | 🧩 [OnlyShot](https://github.com/A-cat-with-carrots/OnlyShot) | 神仙鱼 / 独立开发者 | 面向工业化 AI 短剧流程的 Claude Skill，从一句想法到剧本、分镜、分镜图、视频和剪辑包 | MIT | 158 | 沉淀短剧钩子、节奏、Story Bible，并集成 Dreamina/Seedance 与 17 类失败模式 |
 | 🧪🏠 [dramai](https://github.com/hyyyyyyz/dramai) | 独立开发者 | 浏览器内的零后端短剧工作台：文本→分镜→图片→视频→剪映 | Apache-2.0 | 19 | 早期项目，适合作为纯前端工作流参考 |
+| 🏆🏠 [板砖漫剧工坊](https://github.com/sjzbh/banzhuan-drama-studio) | sjzbh | 本地优先的小说转漫剧工作台：章节/节拍/导演计划、角色参考图、分镜、Seedream/Seedance 视频、逐句配音、ffmpeg 合成与质量门禁，带 SQLite 持久任务队列和 stdio MCP Server | MIT | 0 | 北京时间 2026-12-16 核验；v0.3.0 提供 Windows/macOS 包与 75 秒演示；真实 API 冒烟覆盖 DeepSeek 文本与文本/生图主备切换；演示为已完成真实项目走查，未实时重跑视频/TTS 生成；早期公开项目 |
 | 🧪💳 [AIDrama Studio](https://github.com/EvoLinkAI/ai-short-drama) | EvoLinkAI | 小说/故事到剧本分析、分镜、图片、视频、配音和成片 | 曾声明 MIT | — | **2026-06-28 仓库无法访问**；此前版本依赖 EvoLink API，暂不列为可用项目 |
 
 ### 工作流标杆与相邻视频生产系统
