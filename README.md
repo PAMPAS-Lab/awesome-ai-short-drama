@@ -114,6 +114,7 @@ This list focuses on projects that address one or more of the following:
 | 📄 [Anim-Director & AniMaker](https://github.com/HITsz-TMG/Anim-Director) | HITsz-TMG | LMM animation direction and MCTS-driven long-form multi-agent animation | Unspecified | 253 | [Anim-Director](https://arxiv.org/abs/2408.09787) · [AniMaker](https://arxiv.org/abs/2506.10540) |
 | 📄 [DramaDirector](https://github.com/iLearn-Lab/DramaDirector) | iLearn-Lab | Geometry-guided short-drama generation with storyboard planning, text-visual reward learning, depth/pose retrieval, and the DramaBoard benchmark | MIT | 1 | [Paper](https://arxiv.org/abs/2606.24107) |
 | 📄 [FilmAgent](https://arxiv.org/abs/2501.12909) | HITsz-TMG et al. | Simulated directors, screenwriters, actors, and cinematographers for production in virtual 3D spaces | — | — | The original GitHub URL now redirects to VideoClaw, so repository stars are not counted separately |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | Freemium | - | - |
 
 ## Research Papers and Benchmarks
 
