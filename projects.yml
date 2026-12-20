@@ -97,6 +97,21 @@ projects:
     checked_at: "2026-10-22"
     notes: Stars checked on 2026-10-22 Beijing time; v0.0.2 released 2026-10-21; Tauri/React/Rust desktop application with FFmpeg plus VideoToolbox/NVENC export; external model APIs and GPU resources required; early release, and provider/model compatibility claims need independent validation
 
+  - name: DramaMesh
+    repo: https://github.com/Zoybzo/drama-mesh
+    team: [Zoybzo]
+    category: end-to-end
+    description: Web 端短剧/漫剧全链路制作平台，覆盖剧本拆解、一致性角色/场景/道具资产库、分镜导演台与画内审片批注、多轨时间轴预演及 FFmpeg 成片导出，支持局域网多人实时协作与内置离线引擎
+    tags: [short-drama, motion-comic, script-to-video, storyboard, character-consistency, asset-management, timeline, ffmpeg, collaboration, realtime-collaboration, local-first, self-hosted]
+    license: MIT
+    stars: 0
+    deployment: [web, self-hosted, local]
+    commercial_api_required: optional
+    source_available: true
+    status: experimental
+    checked_at: "2026-12-20"
+    notes: Author self-submission; stars and repository info checked on 2026-12-20 Beijing time; created 2026-12-16, latest release v0.2.0; single-port Node server with SQLite and built-in offline Local Studio engine, optional OpenAI-compatible LLM/image/video/TTS providers; LAN real-time collaboration with QR join, crew roles, presence, server-side soft locks, chat and pin-on-frame review; CI is green with 61 tests passing in the latest run; new project with limited independent validation
+
   - name: Dramake
     repo: https://github.com/xixihhhh/ai-short-drama-skill
     team: [xixihhhh]
