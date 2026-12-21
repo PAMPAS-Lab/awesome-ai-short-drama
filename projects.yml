@@ -128,6 +128,22 @@ projects:
     checked_at: "2026-10-13"
     notes: Stars checked on 2026-10-13 Beijing time; 2026-10-12 source sync labels v0.1.138; source availability covers only the thin MCP client; generation, consistency gates, auditing and billing run on a prepaid proprietary server
 
+  - name: Maestro MCP
+    repo: https://github.com/AceDataCloud/MaestroMCP
+    team: [Ace Data Cloud]
+    category: agent-skill
+    description: 调用短剧场景生成带角色和对白的样片，按原任务编号修改或延长。
+    tags: [mcp, short-drama, dialogue, script-to-video, commercial-service]
+    license: MIT
+    stars: 1
+    deployment: [local, mcp-client, hosted]
+    commercial_api_required: true
+    source_available: true
+    status: active
+    homepage: https://studio.acedata.cloud/maestro
+    checked_at: "2026-12-21"
+    notes: The open-source MCP server calls a metered hosted API; documentation describes drama output and task-based revisions. Inspect character continuity and dialogue before distribution.
+
   - name: Toonflow
     repo: https://github.com/HBAI-Ltd/Toonflow-app
     team: [HBAI-Ltd]

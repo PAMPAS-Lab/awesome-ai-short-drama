@@ -91,6 +91,7 @@ workflows, models, and resources for AI short-drama and micro-series production.
 | 🧩 [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) | xixihhhh | 导演与制片 Skill，覆盖跨集记忆、连续性与声线账本、预算、任务恢复、验收门禁、剪辑计划与校验脚本 | MIT / 50 | 北京时间 `2026-10-13` 核验；最新推送为 `2026-08-29`；需另接生成工具；示例为制作清单，不代表已验收的完整影片 |
 | 🧩 [Open Film Skills](https://github.com/62656456/ai-film-skills) | 62656456 | 21 个影视 Skill，覆盖编导、资产、分镜、摄影、可选 3D 预演、制作交接与全片审查 | Apache-2.0 / 66 | 北京时间 `2026-10-13` 核验；v1.4.0 同步源码与独立下载包，18 个常规包 + 3 个自选实验包；需外接生成工具，打包与测试不代表成片质量验收 |
 | 🧩💳 [StarReel MCP](https://github.com/starreel/starreel-mcp) | StarReel | 商业剧本到成片服务的开源 MCP 客户端，提供资产、分镜、视频、TTS 等工具 | MIT / 0 | 北京时间 `2026-10-13` 核验；`2026-10-12` 源码同步标注 v0.1.138；仅薄客户端开源，生成、一致性质检、审核和计费依赖预付费闭源服务端 |
+| 🧩💳 [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) | Ace Data Cloud | 在 `drama` 场景下生成带对白的短剧样片，并按原任务 ID 修改或延长 | MIT / 1 | 北京时间 `2026-12-21` 核验；开源 MCP 服务端调用按量计费的云端 API，发布前需人工核对角色连续性和对白 |
 | 🧩 [libtv-skills](https://github.com/libtv-labs/libtv-skills) | LibTV Labs | 将 LibLib.tv 图片/视频 OpenAPI 封装为 OpenClaw 兼容 Skill | MIT / 781 | 是能力适配层，不是完整短剧系统 |
 | 🧩 [VideoClaw Skill](https://github.com/HITsz-TMG/VideoClaw) | HITsz-TMG | 在 OpenClaw 中通过对话启动完整视频/短剧生成 | MIT / 1.5k | 可通过 ClawHub 安装；执行前仍需审核配置及 API 权限 |
 | 🧩 [Drama Skills](https://github.com/zenstory-ai/drama-skills) | ZenStory AI | 11 个短剧/漫剧 Skill，覆盖小说改编、分集剧本、一致性锁、分镜、提示词、投产、剪辑与审查 | MIT / 3.2k | 北京时间 2026-10-22 核验；由 worldwonderer/drama-skills 迁移；v0.9.2 修复成片拼接切点丢音，并提前暴露局部核对、交付分组与时长约束；需外接生成工具与 FFmpeg |
